@@ -10,6 +10,8 @@
 
 NetLedger tient le registre des appareils présents sur le réseau auquel votre Mac est connecté. Il écoute le trafic ARP, DHCP et mDNS, identifie le fabricant et le type probable de chaque appareil, garde l'historique par réseau et vous prévient quand un appareil inconnu apparaît.
 
+![Démonstration : registres, plan d'adressage, visa d'un appareil et journal](docs/screenshots/demo.gif)
+
 > [!WARNING]
 > **Réseaux autorisés seulement.** NetLedger ne capture rien tant que vous n'avez pas déclaré le réseau comme le vôtre (« Mon réseau ») ou autorisé par son administrateur (« Réseau autorisé »). Écouter un réseau sans autorisation peut être illégal. NetLedger est un outil défensif : écoute passive, aucun balayage de ports, aucune interception, aucune usurpation ARP, aucun paquet complet enregistré. Le balayage ARP actif est désactivé par défaut et réservé à « Mon réseau ».
 

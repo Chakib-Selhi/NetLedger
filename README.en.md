@@ -10,6 +10,8 @@
 
 NetLedger keeps a ledger of the devices on the network your Mac is connected to. It listens to ARP, DHCP and mDNS traffic, identifies each device's vendor and probable type, keeps a per-network history, and warns you when an unknown device shows up.
 
+![Demo: ledgers, address plan, approving a device and the journal](docs/screenshots/demo.gif)
+
 > [!WARNING]
 > **Authorized networks only.** NetLedger captures nothing until you declare the network as yours ("My network") or authorized by its administrator ("Authorized network"). Listening to a network without permission may be illegal. NetLedger is a defensive tool: passive listening, no port scanning, no interception, no ARP spoofing, no full packet stored. The active ARP sweep is off by default and limited to "My network".
 
